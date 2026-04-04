@@ -1,0 +1,62 @@
+game:
+  title: "坦克大战"
+  fps: 60
+  screen_width: 800
+  screen_height: 600
+
+tank:
+  player1:
+    speed: 3
+    bullet_speed: 7
+    bullet_cooldown: 500
+    lives: 3
+  player2:
+    speed: 3
+    bullet_speed: 7
+    bullet_cooldown: 500
+    lives: 3
+
+ai:
+  easy:
+    speed: 1.5
+    bullet_speed: 4
+    bullet_cooldown: 1500
+    turn_interval: 2000
+    count: 3
+  normal:
+    speed: 2.0
+    bullet_speed: 5
+    bullet_cooldown: 1200
+    turn_interval: 1500
+    count: 4
+  hard:
+    speed: 2.5
+    bullet_speed: 6
+    bullet_cooldown: 800
+    turn_interval: 1000
+    count: 5
+
+map:
+  tile_size: 40
+  brick_wall_density: 0.15
+  steel_wall_density: 0.05
+  water_density: 0.05
+
+scoring:
+  enemy_destroyed: 100
+  brick_wall_destroyed: 10
+
+level:
+  enemy_increment: 1
+  speed_increment: 0.2
+  max_level: 10
+
+colors:
+  background: [0, 0, 0]
+  player1: [0, 255, 0]
+  player2: [0, 128, 255]
+  enemy: [255, 0, 0]
+  brick_wall: [139, 69, 19]
+  steel_wall: [128, 128, 128]
+  water: [0, 100, 200]
+  bullet: [255, 255, 0]

@@ -1,0 +1,17 @@
+# 坦克大战默认配置文件
+# 此文件为只读文件，请勿修改
+
+# 坦克参数
+tank_speed: 3
+bullet_speed: 6
+bullet_cooldown: 500
+
+# AI参数
+ai_difficulty: 1
+ai_tank_count: 3
+ai_move_interval: 1000
+ai_shoot_chance: 0.3
+
+# 游戏参数
+player_lives: 3
+max_bullets_per_tank: 2

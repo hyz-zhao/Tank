@@ -1,0 +1,27 @@
+game:
+  screen_width: 800
+  screen_height: 600
+  fps: 60
+
+player:
+  speed: 3
+  bullet_speed: 5
+  bullet_cooldown: 500
+  initial_lives: 3
+
+ai:
+  base_speed: 2
+  bullet_speed: 4
+  bullet_cooldown: 1000
+  min_enemies: 3
+  max_enemies: 5
+  turn_interval: 1000
+
+level:
+  base_enemy_count: 3
+  enemy_count_increase: 1
+  speed_increase: 0.2
+
+scoring:
+  enemy_tank: 100
+  brick_wall: 10
